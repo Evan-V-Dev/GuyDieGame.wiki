@@ -12,4 +12,4 @@ This game was made in rememberence of the beautiful ascii game - robby.
 # About Me
 Hi my name is Evan Viele and I decided to make a game in HTML. I usualy use C++ and Python,but I decided to give HTML a shot.
 
-I will add the people of the project when I verify you as a roject member.
+I will add the people of the project when I verify you as a project member.
